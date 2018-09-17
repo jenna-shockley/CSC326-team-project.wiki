@@ -1,0 +1,29 @@
+## Specific Additions and Interactions with Roles
+* Health Care Personnel (HCP)
+  * Lab Procedures: A health care provider can now document lab procedures associated with a lab procedure.  Lab procedures are added and removed from office visits in a similar manner to prescriptions.  When documenting a lab procedure, the HCP selects a priority from 1-4 (1 being the highest), an assigned lab tech, the LOINC code for the procedure, and can add comments.  Lab procedures can only be removed when marked as Not Started.  Added lab procedures are shown in a table on the office visit with the LOINC code, lab tech assigned, priority, status, and comments.
+  * Emergency Health Records: A HCP can request access to health records of a patient in case of an emergency by giving the name or username of the patient.  The records returned contain the name, age, date of birth, gender, and blood type of the patient, as well as any prescriptions and diagnoses of the patient.
+  * Personal Representatives: A HCP has the option to assign personal representatives to a selected patient.  They can also view who represents and who is represented by each patient.  Personal representatives can be added by searching a name or username.
+* Emergency Responder
+  * New Users: Emergency responders were given the same functionality as a basic personnel user.  They can login, view log records, edit demographics, change password, and logout.
+  * Emergency Health Records: An emergency responder can request access to health records of a patient in case of an emergency by giving the name or username of the patient.  The records returned contain the name, age, date of birth, gender, and blood type of the patient, as well as any prescriptions and diagnoses of the patient.
+* Lab Tech
+  * New Users: Lab techs were given the same functionality as a basic personnel user.  They can login, view log records, edit demographics, change password, and logout.
+  * Lab Procedures: Lab techs can view lab procedures assigned to them with the following fields: LOINC code, priority, date, comments, status, and patient.  They can progress the status from Not Started to In Progress, or from In Progress to Completed.  They can edit the comments once the procedure is completed.  They can also reassign the lab procedure to another lab tech in the system.
+* Patient
+  * Lab Procedures: Patients can view lab procedures on a past office visit in a table.  Each lab procedure reports the LOINC code, priority, date, comments, and status.
+  * Personal Representatives: A patient can add another patient as a personal representative by giving that patient's name or username.  They can also remove a given personal representative or chose to not represent a given patient.  Personal representatives and patients represented by the user are shown in separate tables.
+* Administrator
+  * Lab Procedures: Admins can add, edit, view, and delete lab codes in the system.
+  * New Users: Admins can add users with responder or lab tech roles.
+
+## Roles: General Information
+There are currently five roles in the iTrust2 Medical Records system. The role of a user determines their viewing and editing capabilities.
+* Health Care Personnel (HCP): A health care professional who works with medical records. There are several types of HCPs:
+    * Licensed Health Care Professional (LHCP): A licensed health care professional that is allowed by a particular patient to view all approved medical records. In general, a patient does not know this non-designated health care professional, such as an emergency room doctor, and the set of approved records may be smaller than that granted to a designated licensed healthcare professional.
+    * Designated Licensed Health Care Professional (DLHCP): A licensed health care professional that is allowed by a particular patient to view all approved medical records. Any LHCP can be a DLHCP to some patients (with whom he/she has an established relationship) and an LHCP to others (whom he/she has never/rarely seen before).
+    * Unlicensed Authorized Personnel (UAP): A health care worker such as a medical secretary, case manager, care coordinator, or other authorized clerical-type personnel. An unlicensed personnel can enter and edit demographic information, diagnosis, office visit notes and other medical information, and can view records.
+* Emergency Responder: The emergency responder is allowed to view a patient's most relevant information. The set of approved records may be smaller than that granted to a licensed healthcare professional.
+* Lab Tech: The lab tech is allowed to view any lab procedures assigned to them. They can update the status when they start working on it, and upon completing a procedure, edit the comments upon it. They should also be able to assign any lab procedure currently assigned to them to another lab tech.
+* Patient: Upon their first visit to a practice using the iTrust2 medical records system a patient is assigned a medical identification (MID) name and password. Then, this person's electronic records are accessible via the iTrust2 Medical Records system.
+    * Personal Representative: Someone who is authorized to view records for and make health decisions for another patient. A patient can have multiple personal representatives, and one patient can serve as the personal representative for multiple patients.
+* Administrator: The administrator assigns medical identification numbers and passwords to LHCPs. [Note: for simplicity of the project, an administrator is added by directly entering the administrator into the database by an administrator that has access to the database.]
