@@ -146,4 +146,4 @@ The new code we write will be tested through both white box and system tests.  T
 |-----------------------------------------------------|--------:|-------|--------------:|------------:|
 | Make Reflection Document | [#21](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/21) | all | 2 hours |  |
 
-![Gantt Chart](https://github.com/jenna-shockley/CSC326-team-project/GanttChart.JPG)
+![Gantt Chart](https://github.com/jenna-shockley/CSC326-team-project/blob/master/GanttChart.JPG)
