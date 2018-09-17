@@ -21,11 +21,11 @@ There are currently five roles in the iTrust2 Medical Records system. The role o
 ***
 
 **Functional Requirements**
-* [Updated UC1 User Functionality](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/wiki/UC1-User-Functionality)
-* [Updated UC4 Demographics](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/wiki/UC4-Demographics)
-* [UC15 Emergency Health Records](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/wiki/UC15-Emergency-Health-Records)
-* [UC16 Personal Representatives](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/wiki/UC16-Personal-Representatives)
-* [UC17 Lab Procedures](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/wiki/UC17-Lab-Procedures)
+* [Updated UC1 User Functionality](https://github.com/jenna-shockley/CSC326-team-project/wiki/UC1-User-Functionality)
+* [Updated UC4 Demographics](https://github.com/jenna-shockley/CSC326-team-project/wiki/UC4-Demographics)
+* [UC15 Emergency Health Records](https://github.com/jenna-shockley/CSC326-team-project/wiki/UC15-Emergency-Health-Records)
+* [UC16 Personal Representatives](https://github.com/jenna-shockley/CSC326-team-project/wiki/UC16-Personal-Representatives)
+* [UC17 Lab Procedures](https://github.com/jenna-shockley/CSC326-team-project/wiki/UC17-Lab-Procedures)
 
 ***
 
