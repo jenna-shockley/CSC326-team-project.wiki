@@ -1,0 +1,8 @@
+![UC15 Design UML](https://media.github.ncsu.edu/user/6613/files/808ac2d6-43b5-11e8-997d-9cd1d0f9e449)
+The layout.html and the viewEmergencyRecords.html will be the two classes that implement the front end for UC15. Layout.html will add the functionality to click on the view emergency records page in the dropdown menu for both the HCP and the emergency responder. The viewEmergencyRecords.html will be the page layout for searching for a patient using their MID or name and viewing their respective emergency record.
+
+In the backend, we will have to add the functionality to view emergency records to both the responder and the HCP. We can do this by adding a viewEmergencyRecord() function in both the HCPController.java class and the ResponderController.java class. We will also have to create an APIEHRController.java which will handle both getting the patient by their MID number and getting the patient by their name. In the API Controller, we will have three methods: one to get the basic EHR data (name, age, date of birth, gender, and blood type), one to retrieve all the prescriptions, and one to retrieve all the diagnoses for the specified patient.
+
+We will also have to create a new TransactionType in order to log each time a user accesses an Emergency Health Record.
+
+Something we could have done better in this design would probably be finding a way to not have to create two repeated functions for viewEmergencyRecords() in both the HCPController.java and the ResponderController.java, but instead find a way to only write this code once.
