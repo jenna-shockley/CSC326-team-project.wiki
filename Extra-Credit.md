@@ -1,0 +1,7 @@
+* [Duplicating Office Visits](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/55)
+* [Non Deleting Prescriptions](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/64)
+* [Disappearing Notes on Office Visit](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/65)
+* [Unable to Remove Certain Users](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/66)
+* [Prescheduled Not Saved](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/67)
+* [Demographics Phone Number Error Message](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/68)
+* [Demographics 500 Error](https://github.ncsu.edu/engr-csc326-spring2018/csc326-TP-203-4/issues/89)
